@@ -35,13 +35,13 @@ const products = [
   },
   {
     name:"کود اسید هیومیک پودری (HUMIC ACID)",
-    brand:"BIORUN (بایوران)",
+    brand:"شرکت بایوران (BIORUN)",
     weight:"۱ کیلوگرم",
     packageLabel:"وزن بسته‌بندی",
     featuresTitle:"کاربردهای اصلی",
     price:"۱٬۷۰۰٬۰۰۰ تومان",
     type:"کود اسید هیومیک",
-    image:"assets/humic-acid.webp",
+    image:"assets/micro-humic.webp",
     description:"اسید هیومیک پودری محصولی هیومیکی برای بهبود شرایط خاک و کمک به رشد ریشه و جذب بهتر عناصر غذایی است که در برنامه تغذیه گیاهان مورد استفاده قرار می‌گیرد.",
     features:[
       "کمک به بهبود ساختار خاک",
