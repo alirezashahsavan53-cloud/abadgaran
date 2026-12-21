@@ -179,7 +179,7 @@ function setTab(tab){
  $("fertilizers-panel").classList.toggle("active",tab==="fertilizers");
  $("texts-panel").classList.toggle("active",tab==="texts");
  $("content").style.display=home?"none":"";
- $("contact").style.display=home?"none":"";
+ $("contact").style.display=home?"":"none";
  $("section-title").textContent=tab==="fertilizers"?"کودها":"مطالب آبادگران";
  if(home) $("site-search").value="";
  filterContent(home?"":$("site-search").value);
